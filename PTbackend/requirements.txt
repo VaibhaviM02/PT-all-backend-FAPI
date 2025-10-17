@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+passlib[bcrypt]
+python-multipart
+cd "C:\Users\DELL\PT-all backend FAPI"
+python -m uvicorn PTbackend.main:app --reload
